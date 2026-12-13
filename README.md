@@ -1,7 +1,10 @@
 ## Hi, I'm Mahesh 👋
 
+Infrastructure & Platform engineer based in Bengaluru. I enjoy solving hard problems around developer experience and self-service infrastructure.
+
 ### Current projects
 
+- **[provider-openai](https://github.com/maheshrijal/provider-openai)**: Manage OpenAI projects, service accounts and rate limits through Crossplane.
 - **[mysq](https://github.com/maheshrijal/mysq)**: MySQL performance diagnostics in your terminal.
 - **[zocli](https://github.com/maheshrijal/zocli)**: Zomato order history and spending analytics.
 - **[F1 Recap](https://github.com/maheshrijal/f1recap)**: Formula 1 highlights, calendars, and standings. [Visit](https://f1recap.pages.dev)
@@ -19,13 +22,3 @@
 - **[dns](https://github.com/maheshrijal/dns)**: My domain's DNS managed with Terraform.
 - **[linux-dev-playbook](https://github.com/maheshrijal/linux-dev-playbook)**: Linux and WSL workstation setup with Ansible.
 - **[dotfiles](https://github.com/maheshrijal/dotfiles)**: My personal configuration files.
-
-### Blog posts & TILs
-
-<!-- BLOG-POST-LIST:START -->
-- [Coding with Agents](https://maheshrijal.com/blog/coding-with-agents/)
-- [Horizontal Scroll on MacOS](https://maheshrijal.com/til/horizontal-scroll-on-macos/)
-- [Duplicate current browser tab](https://maheshrijal.com/til/duplicate-current-browser-tab/)
-- [Using IaC to Manage DNS Records](https://maheshrijal.com/blog/using-iac-to-manage-dns-records/)
-- [Bash Shebang: /bin/bash vs env bash](https://maheshrijal.com/til/shebang/)
-<!-- BLOG-POST-LIST:END -->
